@@ -1,6 +1,6 @@
-Fullstack Developer | Android & iOS Native
+Full-stack developer · PHP/Laravel · SQL Server · Angular · León, Spain
 
-Angular · Kotlin · Swift · TypeScript · Java · BBDD · API Rest · AI-Assisted
+PHP · Laravel · SQL Server · MySQL · Angular · TypeScript · Java (Android) · Cursor · MCP
 
 ---
 
@@ -12,7 +12,7 @@ Angular · Kotlin · Swift · TypeScript · Java · BBDD · API Rest · AI-Assis
 
 ---
 
-**Open to work** · Frontend Angular / Mobile Android & iOS
+**Open to work** · Full-stack / backend (PHP, Laravel) · remote or León
 
 ---
 
