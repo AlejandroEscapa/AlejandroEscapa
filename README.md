@@ -21,10 +21,12 @@ I work across seven of its production systems, from urgent fixes to complete mod
 
 ## Education
 
-- **Master's in Android and iOS development** <sub>2024 – 2026</sub>
-  - [GameVision](https://github.com/AlejandroEscapa/GameVisionTFM): Android social app for gamers (Kotlin, Jetpack Compose, Clean Architecture). Final project, 9/10.
-  - [MatchVision](https://github.com/AlejandroEscapa/MatchVisionTFM): live football tracking for iOS (Swift, SwiftUI, MVVM, Firebase). Final project, 9/10.
-- **Higher Technician in Multiplatform App Development** <sub>2021 – 2023</sub>
+- **Master's in Android and iOS development** · Tokio School (online) <sub>2024 – 2026</sub><br>
+  800 hours of native mobile development with Kotlin on Android and Swift on iOS. I finished with two final projects, both graded 9/10:
+  - [GameVision](https://github.com/AlejandroEscapa/GameVisionTFM): Android social app for gamers (Kotlin, Jetpack Compose, Clean Architecture).
+  - [MatchVision](https://github.com/AlejandroEscapa/MatchVisionTFM): live football tracking for iOS (Swift, SwiftUI, MVVM, Firebase).
+- **Higher Technician in Multiplatform App Development** · IES San Andrés, León <sub>2021 – 2023</sub><br>
+  Official 2,000-hour vocational degree (120 ECTS) covering application development in Java and Python. It includes a 400-hour internship, which I did at Leasba.
 
 ## Stack
 
