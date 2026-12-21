@@ -15,6 +15,9 @@ Built from scratch the Angular 21 SPA of a vending-kiosk system, with real Strip
 **Leasba** · Backend Developer · internship <sub>Mar – May 2023 · 3 months</sub><br>
 Worked on invoicing and business workflows in Microsoft Dynamics 365 Business Central with AL, plus occasional Java integrations.
 
-**Education** · Master's in Android and iOS development (2024 – 2026): two final projects graded 9/10, [GameVision](https://github.com/AlejandroEscapa/GameVisionTFM) (Kotlin) and [MatchVision](https://github.com/AlejandroEscapa/MatchVisionTFM) (SwiftUI). Higher Technician in Multiplatform App Development (2021 – 2023). Production code at work is private.
+**Education**<br>
+Master's in Android and iOS development <sub>2024 – 2026</sub>: two final projects graded 9/10, [GameVision](https://github.com/AlejandroEscapa/GameVisionTFM) (Kotlin) and [MatchVision](https://github.com/AlejandroEscapa/MatchVisionTFM) (SwiftUI).<br>
+Higher Technician in Multiplatform App Development <sub>2021 – 2023</sub><br>
+Production code at work is private.
 
 [Web](https://aoe-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alejandro-olivares-escapa) · alejandro.oliesc97@gmail.com
